@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recursos — SeuCode Club</title>
+  <meta name="description" content="Conheça o agente, a voz em português, os modelos de ponta, o terminal, os plugins e o tema Matrix do SeuCode Desktop." />
+  <meta name="theme-color" content="#05120c" />
+  <link rel="icon" type="image/png" href="assets/img/code-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="SeuCode Club" />
+  <meta property="og:title" content="Recursos — SeuCode Club" />
+  <meta property="og:description" content="Agente, voz, modelos, terminal, plugins e tema Matrix. Veja o que vem no clube." />
+  <meta property="og:image" content="assets/img/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SeuCode Club — seu código, no ritmo da IA." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/img/og-card.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="recursos">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="site-header"></div>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Você está aqui">
+          <a href="index.html">Início</a>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          <span>Recursos</span>
+        </nav>
+        <span class="eyebrow">Recursos</span>
+        <h1>Tudo o que o seu fluxo pediu — e o que ainda não sabia.</h1>
+        <p class="lead">Um editor, um agente, todos os modelos e a sua voz. Conheça o que você desbloqueia ao entrar no SeuCode Club.</p>
+        <div class="page-hero-actions">
+          <a class="btn btn-primary" href="criar-conta.html?plano=anual">Assinar o clube <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <a class="btn btn-ghost" href="planos.html">Comparar planos</a>
+        </div>
+        <nav class="anchor-nav" aria-label="Atalhos para os recursos">
+          <a href="#agente">Agente</a>
+          <a href="#voz">Voz</a>
+          <a href="#modelos">Modelos</a>
+          <a href="#terminal">Terminal &amp; Git</a>
+          <a href="#plugins">Plugins</a>
+          <a href="#desktop">Desktop</a>
+          <a href="#novidades">Novidades</a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- Agente -->
+      <section class="resource-block" id="agente">
+        <div class="split">
+          <div class="split-copy">
+            <span class="eyebrow">Agente</span>
+            <h2>Um agente que programa com você — não no seu lugar.</h2>
+            <p>Descreva o objetivo em português. O agente entende o projeto inteiro, planeja o que fazer, edita os arquivos certos e roda os comandos necessários. Antes de qualquer mudança crítica, ele pede a sua aprovação.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Lê e entende a estrutura do projeto</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Cria, edita e move arquivos com diffs revisáveis</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Roda testes, comandos e corrige o que quebrar</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Trabalha em modo plano, assistido ou autônomo</li>
+            </ul>
+            <a class="btn btn-ghost" href="criar-conta.html?plano=anual">Começar com o agente <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <div class="split-visual">
+            <div class="visual-panel visual-panel--chat">
+              <div class="chat">
+                <div class="msg msg-user">Refatore o componente de checkout e adicione validação de cupom.</div>
+                <div class="msg msg-ai">
+                  <span class="msg-avatar"><img src="assets/img/code-logo.png" alt="" width="23" height="23" /></span>
+                  <span class="msg-bubble">Vou ler <code>src/checkout</code>, atualizar o formulário e criar os testes. Posso alterar 4 arquivos — quer revisar o plano antes?</span>
+                </div>
+                <div class="chat-actions">
+                  <span class="chat-chip"><svg class="icon"><use href="#i-file"></use></svg>4 arquivos</span>
+                  <span class="chat-chip"><svg class="icon"><use href="#i-check"></use></svg>Aprovar plano</span>
+                  <span class="chat-chip"><svg class="icon"><use href="#i-git"></use></svg>Ver diff</span>
+                </div>
+              </div>
+              <div class="mini-terminal" aria-hidden="true">
+                <div class="mini-terminal-bar"><i></i><i></i><i></i><em>execução</em></div>
+                <div class="mini-terminal-body">
+                  <p><span class="prompt">›</span> npm test -- checkout</p>
+                  <p class="ok">✓ 18 testes passando</p>
+                  <p class="dim">→ aguardando sua revisão</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Voz -->
+      <section class="resource-block" id="voz">
+        <div class="split is-reverse">
+          <div class="split-copy">
+            <span class="eyebrow">Voz</span>
+            <h2>Fale. O código aparece.</h2>
+            <p>Ditado em português de verdade, com um glossário que aprende os seus nomes, comandos e termos técnicos. Ideal para quem pensa mais rápido do que digita — ou para dar um respiro ao pulso.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Transcrição em português, com pontuação</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Glossário personalizado do clube</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Reconhecimento local ou na nuvem, você escolhe</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Atalho global para ditar em qualquer campo</li>
+            </ul>
+            <a class="btn btn-ghost" href="faq.html#produto">Como funciona o ditado <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <div class="split-visual">
+            <div class="visual-panel visual-panel--voice">
+              <div class="voice-orb"><svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg></div>
+              <div class="voice-caption">
+                “Crie a seção de planos com os dois períodos e o botão de assinatura.”
+                <span>transcrito em 0,8s · glossário ativo</span>
+              </div>
+              <div class="wave voice-wave" aria-hidden="true">
+                <span style="--i: 0"></span><span style="--i: 1"></span><span style="--i: 2"></span><span style="--i: 3"></span><span style="--i: 4"></span><span style="--i: 5"></span><span style="--i: 6"></span><span style="--i: 7"></span><span style="--i: 8"></span><span style="--i: 9"></span><span style="--i: 10"></span><span style="--i: 11"></span><span style="--i: 12"></span><span style="--i: 13"></span><span style="--i: 14"></span><span style="--i: 15"></span>
+              </div>
+              <span class="tag tag--accent">Português · local ou nuvem</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Modelos -->
+      <section class="resource-block" id="modelos">
+        <div class="split">
+          <div class="split-copy">
+            <span class="eyebrow">Modelos</span>
+            <h2>O modelo certo para cada tarefa.</h2>
+            <p>Rascunho rápido, refatoração pesada, revisão de segurança ou conversa com o projeto: troque de modelo sem trocar de contexto. Você também pode conectar suas próprias chaves e provedores.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Grok, Qwen e mais</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Troca de modelo no meio da conversa</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Roteamento automático para a melhor resposta</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Suas chaves, suas regras de uso</li>
+            </ul>
+            <a class="btn btn-ghost" href="planos.html">Ver o que está incluído <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <div class="split-visual">
+            <div class="visual-panel visual-panel--models">
+              <div class="model-row"><span class="model-mark">G</span>GPT <span>disponível</span></div>
+              <div class="model-row"><span class="model-mark">C</span>Claude <span>disponível</span></div>
+              <div class="model-row"><span class="model-mark">G</span>Gemini <span>disponível</span></div>
+              <div class="model-row"><span class="model-mark">D</span>DeepSeek <span>disponível</span></div>
+              <div class="model-row"><span class="model-mark">K</span>Kimi <span>disponível</span></div>
+              <div class="model-row"><span class="model-mark">Q</span>Qwen <span>disponível</span></div>
+              <p class="form-note">A disponibilidade varia conforme o provedor conectado e pode mudar com o tempo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Terminal e Git -->
+      <section class="resource-block" id="terminal">
+        <div class="split is-reverse">
+          <div class="split-copy">
+            <span class="eyebrow">Terminal &amp; Git</span>
+            <h2>Do comando ao commit, sem sair do fluxo.</h2>
+            <p>Um terminal de verdade, histórico de comandos e um painel de Git que mostra o que mudou antes de você commitar. O agente pode rodar testes, criar branches e abrir pull requests — sempre com o seu aval.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Terminal integrado com múltiplas abas</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Diffs lado a lado antes de aplicar</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Commits, branches e pull requests</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Comandos com aprovação e sandbox</li>
+            </ul>
+          </div>
+          <div class="split-visual">
+            <div class="visual-panel visual-panel--terminal">
+              <div class="term-head"><i></i><i></i><i></i><span>seucode — zsh</span></div>
+              <div class="term-body">
+                <p><span class="t-prompt">~/clube ›</span> seucode test</p>
+                <p class="t-ok">✓ 42 testes passando em 3,8s</p>
+                <p><span class="t-prompt">~/clube ›</span> git status</p>
+                <p class="t-dim">modified: src/checkout/form.tsx</p>
+                <p class="t-dim">modified: src/checkout/coupon.ts</p>
+                <p><span class="t-prompt">~/clube ›</span> git add . &amp;&amp; git commit -m "feat: cupom"</p>
+                <p class="t-ok">✓ commit criado · branch feat/cupom</p>
+                <p><span class="t-prompt">~/clube ›</span> <span class="caret"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Plugins -->
+      <section class="resource-block" id="plugins">
+        <div class="split">
+          <div class="split-copy">
+            <span class="eyebrow">Plugins &amp; temas</span>
+            <h2>O clube se molda ao seu jeito.</h2>
+            <p>Voz, automações, temas, integrações e experimentos da comunidade. Instale um plugin em segundos, combine com atalhos e monte o ambiente que combina com você.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Plugins de voz, produtividade e automação</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Temas claro, escuro e Matrix</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Atalhos e comandos personalizados</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Publicação de plugins pela comunidade</li>
+            </ul>
+            <a class="btn btn-ghost" href="contato.html#comunidade">Conhecer a comunidade <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <div class="split-visual">
+            <div class="visual-panel">
+              <div class="plugin-grid">
+                <span class="plugin-tile"><svg class="icon"><use href="#i-mic"></use></svg>voz</span>
+                <span class="plugin-tile"><svg class="icon"><use href="#i-grid"></use></svg>matrix</span>
+                <span class="plugin-tile"><svg class="icon"><use href="#i-git"></use></svg>git</span>
+                <span class="plugin-tile"><svg class="icon"><use href="#i-terminal"></use></svg>scripts</span>
+                <span class="plugin-tile"><svg class="icon"><use href="#i-shield"></use></svg>revisão</span>
+                <span class="plugin-tile"><svg class="icon"><use href="#i-globe"></use></svg>deploy</span>
+              </div>
+              <div class="matrix-preview" aria-hidden="true">
+                <div>01001 1101 0010 1101 01 1101</div>
+                <div class="m-hl">10110 0011 1100 0110 10 0011</div>
+                <div>00101 1110 0101 1010 01 1110</div>
+                <div>11010 0101 1011 0011 01 0101</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Desktop -->
+      <section class="resource-block" id="desktop">
+        <div class="split is-reverse">
+          <div class="split-copy">
+            <span class="eyebrow">SeuCode Desktop</span>
+            <h2>Seu projeto na sua máquina. A IA ao lado.</h2>
+            <p>O app que reúne editor, terminal, agente, voz e temas em um só lugar. Seus arquivos ficam no seu computador, com o poder da IA quando você pedir.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Windows, macOS e Linux</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Atualizações automáticas e canal beta</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Funciona com projetos locais e repositórios Git</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Dados e chaves no seu dispositivo</li>
+            </ul>
+            <a class="btn btn-primary" href="criar-conta.html?plano=anual">Baixar com o clube <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+            <p class="form-note" style="margin-top:10px">O download é liberado após a assinatura. A versão de demonstração deste site não entrega arquivos.</p>
+          </div>
+          <div class="split-visual">
+            <div class="visual-panel">
+              <div class="mock-desktop">
+                <div class="mock-side"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="mock-editor"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+              <div class="app-status" style="margin:14px -16px -16px;border-top:1px solid var(--line)">
+                <span>main</span><span>projeto local</span><span class="status-ok">sincronizado</span><span>Matrix: on</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Novidades -->
+    <section class="section" id="novidades">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Novidades</span>
+          <h2>O clube não para de evoluir.</h2>
+          <p class="lead">Um resumo do que chegou nas últimas versões. Assinantes recebem as novidades antes — e ajudam a decidir o que vem depois.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-head"><h3>Tema Matrix, do jeito que você pediu</h3><span class="tag">v1.5</span><span class="timeline-date">DEZ 2026</span></div>
+            <p>Uma nova camada visual para longas sessões de código: chuva de caracteres, contraste ajustado e realces em amarelo e verde da logomarca.</p>
+            <ul>
+              <li>Chuva de código em segundo plano, com desempenho otimizado.</li>
+              <li>Paleta escura de baixo cansaço visual e realces em amarelo e verde.</li>
+              <li>Atalhos para alternar entre temas claro, escuro e Matrix.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><h3>Voz e conversa em português</h3><span class="tag tag--accent">v1.4</span><span class="timeline-date">NOV 2026</span></div>
+            <p>Ditado com glossário personalizado, leitura automática das respostas e suporte a reconhecimento local ou na nuvem.</p>
+            <ul>
+              <li>Glossário “SeuCode” para nomes, comandos e termos técnicos.</li>
+              <li>Whisper local, Nemotron e System.Speech no mesmo fluxo.</li>
+              <li>Botão “Conversar” para ouvir a resposta sem sair do editor.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><h3>Agente no desktop</h3><span class="tag tag--accent">v1.3</span><span class="timeline-date">OUT 2026</span></div>
+            <p>O agente passou a editar múltiplos arquivos, rodar comandos e mostrar diffs antes de aplicar qualquer mudança.</p>
+            <ul>
+              <li>Planos de execução revisáveis antes da edição.</li>
+              <li>Integração com terminal, testes e Git.</li>
+              <li>Aprovação obrigatória para ações destrutivas.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-inner reveal">
+          <h2>Gostou do que viu? O clube está aberto.</h2>
+          <p>Assine mensal ou anual e receba acesso completo ao SeuCode Desktop, ao agente e a todas as atualizações.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-lg" href="criar-conta.html?plano=anual">Assinar o clube <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn-ghost btn-lg" href="planos.html">Ver planos</a>
+          </div>
+          <p class="cta-fine">Cancele quando quiser · sem fidelidade</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

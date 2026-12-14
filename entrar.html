@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrar — SeuCode Club</title>
+  <meta name="description" content="Acesse sua conta do SeuCode Club e continue de onde parou." />
+  <meta name="theme-color" content="#05120c" />
+  <link rel="icon" type="image/png" href="assets/img/code-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="SeuCode Club" />
+  <meta property="og:title" content="Entrar — SeuCode Club" />
+  <meta property="og:description" content="Acesse sua conta do clube." />
+  <meta property="og:image" content="assets/img/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SeuCode Club — seu código, no ritmo da IA." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/img/og-card.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="entrar">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="site-header"></div>
+
+  <main id="conteudo">
+    <div class="auth-layout">
+      <aside class="auth-aside" aria-label="Sobre o clube">
+        <a class="brand" href="index.html" aria-label="SeuCode — página inicial">
+          <img src="assets/img/code-logo.png" width="38" height="38" alt="" />
+          <span class="brand-word">Seu<span>Code</span></span>
+          <span class="brand-tag">CLUB</span>
+        </a>
+        <h2>Bem-vindo de volta ao clube.</h2>
+        <p>Seu projeto, seu histórico e a IA no mesmo lugar. Entre para continuar de onde parou.</p>
+        <ul class="check-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Agente, voz e terminal no desktop</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Os principais modelos em um só chat</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Plugins, temas e atualizações do clube</li>
+        </ul>
+        <div class="auth-quote">
+          <p>“Você descreve, revisa e aprova. O resto é com o clube.”</p>
+          <span>Manifesto SeuCode</span>
+        </div>
+      </aside>
+
+      <div class="auth-main">
+        <div class="auth-card">
+          <span class="badge"><span class="dot"></span> Área do assinante</span>
+          <h1>Entrar no clube.</h1>
+          <p>Use o e-mail da sua assinatura para acessar o SeuCode Desktop e a comunidade.</p>
+
+          <p class="demo-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+            Site em demonstração: o login ainda não está conectado a uma conta real.
+          </p>
+
+          <form class="form-grid" data-login>
+            <div class="field">
+              <label for="login-email">E-mail</label>
+              <input class="control" id="login-email" name="email" type="email" placeholder="seu@email.com" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="login-password">Senha</label>
+              <input class="control" id="login-password" name="senha" type="password" placeholder="Sua senha" required autocomplete="current-password" />
+            </div>
+            <div class="auth-meta">
+              <label class="checkline" style="margin:0">
+                <input type="checkbox" name="lembrar" />
+                <span>Lembrar de mim</span>
+              </label>
+              <a href="contato.html">Esqueci minha senha</a>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">
+              Entrar
+              <svg class="icon" aria-hidden="true"><use href="#i-log-in"></use></svg>
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="auth-divider">ou</div>
+          <p class="auth-alt">Ainda não é assinante? <a href="criar-conta.html?plano=anual">Assinar o clube</a></p>
+          <p class="auth-alt" style="margin-top:10px"><a href="index.html" style="color:var(--muted)">Voltar para o site</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

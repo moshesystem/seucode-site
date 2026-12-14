@@ -1,0 +1,43 @@
+/* =========================================================
+   SeuCode Club — folha principal
+   Edite cada módulo separadamente:
+   - base.css       tokens, tipografia, botões, formulários
+   - matrix.css     chuva Matrix sutil de fundo
+   - layout.css     topo, navegação, rodapé
+   - components.css hero e janela do app
+   - sections.css   blocos da home e páginas internas
+   - pricing.css    planos, comparação e FAQ
+   - pages.css      contato, login, checkout, legal, 404
+   ========================================================= */
+
+@import url("base.css");
+@import url("matrix.css");
+@import url("layout.css");
+@import url("components.css");
+@import url("sections.css");
+@import url("pricing.css");
+@import url("pages.css");
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .marquee-track {
+    animation: none !important;
+  }
+}

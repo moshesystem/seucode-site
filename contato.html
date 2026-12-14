@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato — SeuCode Club</title>
+  <meta name="description" content="Fale com o time do SeuCode: dúvidas sobre a assinatura, suporte técnico, comunidade, parcerias e imprensa." />
+  <meta name="theme-color" content="#05120c" />
+  <link rel="icon" type="image/png" href="assets/img/code-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="SeuCode Club" />
+  <meta property="og:title" content="Contato — SeuCode Club" />
+  <meta property="og:description" content="Dúvidas, suporte, comunidade e parcerias. Fale com o time do SeuCode." />
+  <meta property="og:image" content="assets/img/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SeuCode Club — seu código, no ritmo da IA." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/img/og-card.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="contato">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="site-header"></div>
+
+  <main id="conteudo">
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Você está aqui">
+          <a href="index.html">Início</a>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          <span>Contato</span>
+        </nav>
+        <span class="eyebrow">Contato</span>
+        <h1>Fale com a gente.</h1>
+        <p class="lead">Dúvida sobre a assinatura, suporte técnico, ideia de plugin ou parceria: escolha o caminho e mande a sua mensagem. Respondemos de verdade.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:26px">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-card">
+            <h2>Manda a sua mensagem.</h2>
+            <p>Conte o que está acontecendo ou o que você precisa. Se for sobre um bug, inclua o sistema e a versão do app — ajuda muito.</p>
+
+            <p class="demo-note">
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+              <span>Este site é uma demonstração: o formulário registra a mensagem apenas no seu navegador. Para falar agora, escreva para <a href="mailto:contato@seucode.ai" style="color:var(--ice)">contato@seucode.ai</a>.</span>
+            </p>
+
+            <form class="form-grid" data-contact-form>
+              <div class="form-row">
+                <div class="field">
+                  <label for="contact-name">Seu nome</label>
+                  <input class="control" id="contact-name" name="nome" type="text" placeholder="Como podemos te chamar?" required autocomplete="name" />
+                </div>
+                <div class="field">
+                  <label for="contact-email">E-mail</label>
+                  <input class="control" id="contact-email" name="email" type="email" placeholder="seu@email.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="contact-subject">Assunto</label>
+                <select class="control" id="contact-subject" name="assunto" required>
+                  <option value="" selected disabled>Escolha um assunto</option>
+                  <option>Assinatura e cobrança</option>
+                  <option>Suporte técnico</option>
+                  <option>Comunidade</option>
+                  <option>Parcerias</option>
+                  <option>Imprensa</option>
+                  <option>Outro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="contact-message">Mensagem</label>
+                <textarea class="control" id="contact-message" name="mensagem" placeholder="Escreva aqui os detalhes..." required></textarea>
+              </div>
+              <label class="checkline">
+                <input type="checkbox" name="consentimento" required />
+                <span>Autorizo o contato sobre esta mensagem e li a <a href="privacidade.html">política de privacidade</a>.</span>
+              </label>
+              <button class="btn btn-primary" type="submit">
+                Enviar mensagem
+                <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+              </button>
+              <p class="form-note">Ao enviar, você não está criando uma conta nem assinando nada.</p>
+            </form>
+
+            <div class="form-success-panel" data-contact-success>
+              <span class="success-mini"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+              <h3>Mensagem registrada<span data-contact-name></span>!</h3>
+              <p>Como este site é uma demonstração, nada foi enviado a um servidor. Para uma resposta de verdade, escreva para <a href="mailto:contato@seucode.ai">contato@seucode.ai</a>.</p>
+              <button class="btn btn-ghost btn-sm" type="button" data-contact-reset style="margin-top:16px">Enviar outra mensagem</button>
+            </div>
+          </div>
+
+          <div class="contact-side">
+            <div class="contact-method">
+              <div class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></div>
+              <div>
+                <h3>E-mail</h3>
+                <p><a href="mailto:contato@seucode.ai">contato@seucode.ai</a></p>
+                <button class="btn btn-quiet btn-sm" type="button" data-copy="contato@seucode.ai" style="padding-left:0;margin-top:2px">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+                  Copiar endereço
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-method" id="comunidade">
+              <div class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></div>
+              <div>
+                <h3>Comunidade SeuCode</h3>
+                <p>O convite é enviado após a assinatura, no e-mail da conta. Lá a comunidade troca plugins, temas e ideias.</p>
+                <p style="margin-top:6px"><a href="planos.html">Conhecer os planos do clube</a></p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg></div>
+              <div>
+                <h3>Suporte</h3>
+                <p>Resposta em até um dia útil. Assinantes do plano anual têm prioridade na fila.</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></div>
+              <div>
+                <h3>Parcerias e imprensa</h3>
+                <p>Quer levar o clube para o seu time, projeto ou veículo? Use o mesmo e-mail com o assunto “Parcerias” ou “Imprensa”.</p>
+              </div>
+            </div>
+
+            <div class="contact-hours">
+              <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+              Atendimento de segunda a sexta, das 9h às 18h (horário de Brasília).
+            </div>
+
+            <div class="contact-hours" style="border-style:solid">
+              <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+              <span>Dúvidas rápidas? <a href="faq.html" style="color:var(--ice)">Veja a central de ajuda</a>.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

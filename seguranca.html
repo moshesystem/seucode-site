@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Segurança — SeuCode Club</title>
+  <meta name="description" content="Como o SeuCode protege seus dados, suas chaves e seu código. Boas práticas, criptografia, resposta a incidentes e canal para reportar vulnerabilidades." />
+  <meta name="theme-color" content="#05120c" />
+  <link rel="icon" type="image/png" href="assets/img/code-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="legal">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="site-header"></div>
+
+  <main id="conteudo">
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Você está aqui">
+          <a href="index.html">Início</a>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          <span>Segurança</span>
+        </nav>
+        <span class="eyebrow">Confiança</span>
+        <h1>Segurança desde o primeiro commit.</h1>
+        <p class="lead">Seu código é o seu ativo mais valioso. Construímos o clube para que ele continue sendo seu — com transparência, controle e boas práticas.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="legal-layout">
+          <aside class="legal-nav">
+            <h2>Nesta página</h2>
+            <nav aria-label="Seções de segurança">
+              <a href="#compromisso">1. Compromisso</a>
+              <a href="#criptografia">2. Criptografia</a>
+              <a href="#chaves">3. Chaves e credenciais</a>
+              <a href="#acesso">4. Controle de acesso</a>
+              <a href="#infra">5. Infraestrutura</a>
+              <a href="#ia">6. IA e dados</a>
+              <a href="#desenvolvimento">7. Desenvolvimento seguro</a>
+              <a href="#reportar">8. Reportar vulnerabilidade</a>
+              <a href="#incidentes">9. Incidentes</a>
+              <a href="#boas-praticas">10. Boas práticas</a>
+              <a href="#contato">11. Contato</a>
+            </nav>
+          </aside>
+
+          <article class="legal-content legal-body">
+            <!-- IMPORTANTE: revise este documento com apoio jurídico/técnico antes de publicar. -->
+            <div class="legal-meta"><span>Versão 1.0</span><span class="dot"></span><span>Última atualização: 13 de dezembro de 2026</span></div>
+
+            <p>A segurança é parte do produto, não um apêndice. Esta página resume as práticas que adotamos e o que você pode fazer para proteger seu ambiente.</p>
+
+            <h2 id="compromisso">1. Nosso compromisso</h2>
+            <p>Tratamos seu código, suas credenciais e seus dados como informações sensíveis. Buscamos minimizar a coleta, limitar o acesso e dar a você controle sobre o que sai da sua máquina.</p>
+            <p>Este site é uma demonstração da primeira versão. As práticas abaixo descrevem o desenho pretendido para o produto e serão detalhadas tecnicamente antes do lançamento comercial.</p>
+
+            <h2 id="criptografia">2. Criptografia</h2>
+            <ul>
+              <li>Todo tráfego entre o app, o site e os serviços usa TLS moderno.</li>
+              <li>Senhas são armazenadas com hash forte e salt, nunca em texto puro.</li>
+              <li>Dados sensíveis em repouso são criptografados nos serviços que os armazenam.</li>
+              <li>Integrações com provedores de IA usam conexões autenticadas e chaves por usuário quando aplicável.</li>
+            </ul>
+
+            <h2 id="chaves">3. Chaves e credenciais</h2>
+            <p>Chaves de API e credenciais conectadas ficam no seu dispositivo, com armazenamento seguro do sistema operacional sempre que disponível. Não exibimos sua chave completa na interface e recomendamos usar chaves com escopo mínimo e rotação periódica.</p>
+            <p>Nunca pedimos sua senha por e-mail, chat ou telefone. Se alguém pedir em nome do SeuCode, desconfie e nos avise.</p>
+
+            <h2 id="acesso">4. Controle de acesso</h2>
+            <p>O acesso interno a sistemas é baseado no princípio do menor privilégio, com autenticação multifator para a equipe, registros de auditoria e revisão periódica de permissões. Colaboradores só acessam dados quando necessário para suporte ou operação.</p>
+
+            <h2 id="infra">5. Infraestrutura e backups</h2>
+            <p>Serviços de produção rodam em provedores com certificações reconhecidas de segurança. Mantemos backups criptografados, monitoramento de disponibilidade e planos de recuperação testados periodicamente.</p>
+            <p>Os arquivos dos seus projetos ficam no seu computador; a responsabilidade por backups locais é compartilhada com você. O app não substitui uma estratégia de versionamento e backup.</p>
+
+            <h2 id="ia">6. IA e seus dados</h2>
+            <p>Não usamos seu código ou suas conversas para treinar modelos. O envio de contexto a um provedor de IA ocorre apenas quando você usa um recurso que depende dele, conforme o provedor selecionado. Você pode usar modelos locais, conectar suas próprias chaves e apagar conversas a qualquer momento.</p>
+            <p>Evite inserir segredos, dados pessoais sensíveis ou credenciais em prompts desnecessários. O app oferece controles para revisar o contexto enviado.</p>
+
+            <h2 id="desenvolvimento">7. Desenvolvimento seguro</h2>
+            <ul>
+              <li>Revisão de código e análise automatizada de dependências.</li>
+              <li>Testes de segurança antes de releases relevantes.</li>
+              <li>Atualizações de bibliotecas e correções de vulnerabilidades com prioridade.</li>
+              <li>Separação entre ambientes de desenvolvimento, homologação e produção.</li>
+            </ul>
+
+            <h2 id="reportar">8. Reportar uma vulnerabilidade</h2>
+            <div class="legal-callout">Encontrou algo? Escreva para <a href="mailto:contato@seucode.ai?subject=Seguran%C3%A7a%20-%20relato%20de%20vulnerabilidade">contato@seucode.ai</a> com o assunto “Segurança”. Inclua os passos para reproduzir e o impacto estimado. Não explore a falha, não acesse dados de terceiros e não divulgue publicamente antes de conversarmos.</div>
+            <p>Comprometemo-nos a confirmar o recebimento, investigar e manter você informado sobre a correção. Relatos responsáveis são bem-vindos e reconhecidos.</p>
+
+            <h2 id="incidentes">9. Resposta a incidentes</h2>
+            <p>Mantemos um processo de resposta a incidentes com contenção, análise, correção e comunicação. Se um incidente puder afetar dados pessoais relevantes, notificaremos os titulares e a Autoridade Nacional de Proteção de Dados (ANPD) nos prazos legais.</p>
+
+            <h2 id="boas-praticas">10. Boas práticas para você</h2>
+            <ul>
+              <li>Use uma senha única e um gerenciador de senhas.</li>
+              <li>Ative a autenticação em dois fatores quando disponível.</li>
+              <li>Mantenha o app e o sistema operacional atualizados.</li>
+              <li>Revise os diffs antes de aplicar alterações sugeridas pela IA.</li>
+              <li>Não compartilhe chaves em prompts, prints ou mensagens.</li>
+              <li>Faça backups e versionamento dos seus projetos.</li>
+            </ul>
+
+            <h2 id="contato">11. Contato</h2>
+            <p>Dúvidas de segurança: <a href="mailto:contato@seucode.ai">contato@seucode.ai</a>. Para privacidade e dados pessoais, veja a <a href="privacidade.html">Política de Privacidade</a> e os <a href="termos.html">Termos de Uso</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

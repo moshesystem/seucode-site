@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assinar o SeuCode Club</title>
+  <meta name="description" content="Crie sua conta e escolha o plano mensal ou anual do SeuCode Club. Acesso completo ao app, ao agente e à comunidade." />
+  <meta name="theme-color" content="#05120c" />
+  <link rel="icon" type="image/png" href="assets/img/code-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="SeuCode Club" />
+  <meta property="og:title" content="Assinar o SeuCode Club" />
+  <meta property="og:description" content="Escolha o plano, crie sua conta e entre para o clube." />
+  <meta property="og:image" content="assets/img/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SeuCode Club — seu código, no ritmo da IA." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/img/og-card.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="conta">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="site-header"></div>
+
+  <main id="conteudo">
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Você está aqui">
+          <a href="index.html">Início</a>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          <a href="planos.html">Planos</a>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          <span>Assinar</span>
+        </nav>
+        <span class="eyebrow">Checkout</span>
+        <h1>Bem-vindo ao SeuCode Club.</h1>
+        <p class="lead">Escolha o plano, crie sua conta e comece a programar com companhia. Leva menos de dois minutos.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:18px">
+      <div class="container">
+        <div class="checkout-layout">
+          <form class="checkout-card" data-checkout>
+            <div class="checkout-steps" aria-label="Etapas da assinatura">
+              <span class="checkout-step is-active"><i>1</i><span>Plano</span></span>
+              <span class="checkout-step-sep"></span>
+              <span class="checkout-step"><i>2</i><span>Conta</span></span>
+              <span class="checkout-step-sep"></span>
+              <span class="checkout-step"><i>3</i><span>Pagamento</span></span>
+            </div>
+
+            <p class="demo-note">
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+              Este checkout é uma demonstração: nenhum pagamento será processado e nenhum dado sai do seu navegador. A integração real será conectada na próxima etapa.
+            </p>
+
+            <div class="checkout-section">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg> Escolha o seu plano</h2>
+              <div class="plan-options">
+                <label class="plan-option">
+                  <input type="radio" name="plano" value="mensal" data-plan-radio required />
+                  <span class="plan-option-body">
+                    <span class="plan-option-head">Mensal <span class="tag tag--accent">Flexível</span></span>
+                    <span class="plan-option-price">R$ 39 <small>/mês</small></span>
+                    <span class="plan-option-desc">Cancele quando quiser</span>
+                  </span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plano" value="anual" data-plan-radio required />
+                  <span class="plan-option-body">
+                    <span class="plan-option-head">Anual <span class="tag">2 meses grátis</span></span>
+                    <span class="plan-option-price">R$ 390 <small>/ano</small></span>
+                    <span class="plan-option-desc">R$ 32,50/mês · economize R$ 78</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="checkout-section">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg> Crie a sua conta</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="checkout-name">Nome completo</label>
+                  <input class="control" id="checkout-name" name="nome" type="text" placeholder="Como podemos te chamar?" required autocomplete="name" />
+                </div>
+                <div class="field">
+                  <label for="checkout-email">E-mail</label>
+                  <input class="control" id="checkout-email" name="email" type="email" placeholder="seu@email.com" required autocomplete="email" />
+                  <span class="hint">É para este e-mail que enviamos o acesso e a nota fiscal.</span>
+                </div>
+                <div class="field">
+                  <label for="checkout-password">Senha</label>
+                  <input class="control" id="checkout-password" name="senha" type="password" placeholder="Mínimo de 8 caracteres" required minlength="8" autocomplete="new-password" />
+                </div>
+              </div>
+            </div>
+
+            <div class="checkout-section">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-card"></use></svg> Forma de pagamento</h2>
+              <div class="pay-methods">
+                <label class="pay-option">
+                  <input type="radio" name="pagamento" value="pix" data-payment checked required />
+                  <span class="pay-option-body"><svg class="icon" aria-hidden="true"><use href="#i-zap"></use></svg> Pix</span>
+                </label>
+                <label class="pay-option">
+                  <input type="radio" name="pagamento" value="cartao" data-payment required />
+                  <span class="pay-option-body"><svg class="icon" aria-hidden="true"><use href="#i-card"></use></svg> Cartão</span>
+                </label>
+                <label class="pay-option">
+                  <input type="radio" name="pagamento" value="boleto" data-payment required />
+                  <span class="pay-option-body"><svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg> Boleto</span>
+                </label>
+              </div>
+
+              <div class="form-grid is-hidden" data-card-fields style="margin-bottom:14px">
+                <div class="field">
+                  <label for="card-name">Nome impresso no cartão</label>
+                  <input class="control" id="card-name" name="card_nome" type="text" placeholder="Como está no cartão" autocomplete="cc-name" />
+                </div>
+                <div class="field">
+                  <label for="card-number">Número do cartão</label>
+                  <input class="control" id="card-number" name="card_numero" type="text" inputmode="numeric" placeholder="0000 0000 0000 0000" maxlength="19" autocomplete="cc-number" />
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="card-exp">Validade</label>
+                    <input class="control" id="card-exp" name="card_validade" type="text" inputmode="numeric" placeholder="MM/AA" maxlength="5" autocomplete="cc-exp" />
+                  </div>
+                  <div class="field">
+                    <label for="card-cvv">CVV</label>
+                    <input class="control" id="card-cvv" name="card_cvv" type="text" inputmode="numeric" placeholder="123" maxlength="4" autocomplete="cc-csc" />
+                  </div>
+                </div>
+              </div>
+
+              <p class="pay-hint" data-pay-hint>Aprovação imediata. O QR Code apareceria na próxima etapa — este checkout é uma demonstração.</p>
+            </div>
+
+            <div class="checkout-section">
+              <label class="checkline">
+                <input type="checkbox" name="termos" required />
+                <span>Concordo com os <a href="termos.html">termos de uso</a> e com a <a href="privacidade.html">política de privacidade</a>, e entendo que este checkout é uma demonstração.</span>
+              </label>
+              <button class="btn btn-primary btn-block" type="submit" style="margin-top:16px">
+                Concluir assinatura
+                <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+              </button>
+              <p class="form-note" style="text-align:center;margin-top:10px">Nenhuma cobrança será feita nesta versão do site.</p>
+            </div>
+          </form>
+
+          <aside class="order-card" aria-label="Resumo do pedido">
+            <div class="order-head">
+              <div class="plan-label"><span>Resumo do pedido</span><span class="tag tag--accent">Clube</span></div>
+              <h2>SeuCode Club</h2>
+              <p>Acesso completo ao app, ao agente e à comunidade.</p>
+            </div>
+            <div class="order-body">
+              <div class="order-line"><span>Plano</span><strong data-summary-plan>SeuCode Club · Mensal</strong></div>
+              <div class="order-line"><span>Valor</span><span><strong data-summary-price>R$ 39</strong> <span data-summary-cycle>/mês</span></span></div>
+              <div class="order-line"><span>Próxima renovação</span><span data-summary-renewal>—</span></div>
+              <div class="order-line order-line--big"><span>Total hoje</span><strong data-summary-total>R$ 39</strong></div>
+              <p class="order-save is-hidden" data-summary-save>Você economiza R$ 78 por ano</p>
+              <ul class="order-benefits">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> SeuCode Desktop completo</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Agente, voz e terminal</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Modelos de ponta em um só chat</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Comunidade e atualizações</li>
+              </ul>
+            </div>
+            <div class="order-foot">
+              <p><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg> Ambiente seguro e demonstrativo.</p>
+              <p style="margin-top:6px"><svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg> Cancele quando quiser, sem fidelidade.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,634 @@
+/* =========================================================
+   SeuCode Club — planos, preços, comparação e FAQ
+   ========================================================= */
+
+.pricing-panel {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 46px;
+  padding: 46px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(70% 90% at 0% 0%, rgba(21, 105, 76, 0.16), transparent 60%),
+    radial-gradient(60% 80% at 100% 100%, rgba(111, 213, 152, 0.09), transparent 60%),
+    rgba(255, 255, 255, 0.018);
+}
+
+.pricing-copy h2 {
+  margin-bottom: 13px;
+  font-size: clamp(1.9rem, 3.3vw, 2.6rem);
+}
+
+.pricing-copy > p {
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.pricing-copy .check-list {
+  gap: 10px;
+}
+
+.pricing-copy .fine {
+  margin: 20px 0 0;
+  color: var(--muted-2);
+  font-size: 11.5px;
+}
+
+.price-card {
+  position: relative;
+  overflow: hidden;
+  padding: 27px;
+  border: 1px solid rgba(168, 236, 192, 0.28);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(90% 60% at 100% 0%, rgba(143, 227, 174, 0.13), transparent 60%),
+    linear-gradient(180deg, #0a2118, #071810);
+  box-shadow: var(--shadow-glow);
+}
+
+.price-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 22px;
+  left: 22px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(168, 236, 192, 0.7), transparent);
+}
+
+.plan-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 17px;
+  color: #cfe9d9;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.plan-label .tag {
+  letter-spacing: 0.06em;
+}
+
+.billing-toggle {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 22px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(4, 13, 8, 0.5);
+}
+
+.billing-toggle button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.billing-toggle button:hover {
+  color: var(--text);
+}
+
+.billing-toggle button.is-active {
+  background: linear-gradient(180deg, rgba(143, 227, 174, 0.26), rgba(21, 105, 76, 0.26));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.billing-toggle .save {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(111, 213, 152, 0.14);
+  color: #b9f4d6;
+  font-size: 9.5px;
+  font-weight: 700;
+}
+
+.price-line {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 5px;
+}
+
+.price-currency {
+  padding-bottom: 9px;
+  color: #b4d3c0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.price-amount {
+  font-family: var(--font-display);
+  font-size: 54px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+}
+
+.price-period {
+  padding-bottom: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.price-sub {
+  min-height: 20px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.price-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 5px 9px;
+  border: 1px solid rgba(111, 213, 152, 0.22);
+  border-radius: 6px;
+  background: rgba(111, 213, 152, 0.07);
+  color: #b9f4d6;
+  font-size: 11px;
+}
+
+.price-save[hidden] {
+  display: none;
+}
+
+.price-save .icon {
+  width: 13px;
+  height: 13px;
+}
+
+.price-card .btn {
+  margin-top: 18px;
+}
+
+.price-card .check-list {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.price-card .check-list li {
+  font-size: 12.5px;
+}
+
+.price-card .fine {
+  margin: 16px 0 0;
+  color: var(--muted-2);
+  font-size: 10.5px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.secure-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+  color: var(--muted-2);
+  font-size: 10.5px;
+}
+
+.secure-note .icon {
+  width: 12px;
+  height: 12px;
+}
+
+/* ---------- Dois cartões (página Planos) ---------- */
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--grad-card);
+}
+
+.plan-card--featured {
+  border-color: rgba(168, 236, 192, 0.32);
+  background:
+    radial-gradient(90% 60% at 100% 0%, rgba(143, 227, 174, 0.14), transparent 60%),
+    linear-gradient(180deg, #0a2118, #071810);
+  box-shadow: var(--shadow-glow);
+}
+
+.plan-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.plan-card h2 {
+  font-size: 19px;
+}
+
+.plan-card .plan-desc {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.plan-card .price-line {
+  margin-bottom: 3px;
+}
+
+.plan-card .price-amount {
+  font-size: 46px;
+}
+
+.plan-card .price-sub {
+  margin-bottom: 18px;
+}
+
+.plan-card .btn {
+  margin-top: 4px;
+}
+
+.plan-card .check-list {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.plan-card .check-list li {
+  font-size: 13px;
+}
+
+.plan-card .fine {
+  margin: 18px 0 0;
+  color: var(--muted-2);
+  font-size: 10.5px;
+  text-align: center;
+}
+
+.plan-ribbon {
+  position: absolute;
+  top: -12px;
+  right: 24px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #8fe3ae, #15694c);
+  box-shadow: 0 8px 20px -8px rgba(143, 227, 174, 0.9);
+  color: #fff;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.plans-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 26px auto 0;
+  color: var(--muted-2);
+  font-size: 11.5px;
+  text-align: center;
+}
+
+.plans-note .icon {
+  width: 14px;
+  height: 14px;
+  color: var(--ice);
+}
+
+/* ---------- Comparação ---------- */
+
+.compare-wrap {
+  margin-top: 46px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.compare {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.compare th,
+.compare td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.compare thead th {
+  background: rgba(255, 255, 255, 0.025);
+  color: #cfe9d9;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.compare thead th:not(:first-child) {
+  text-align: center;
+}
+
+.compare th[scope="row"] {
+  color: #c2ddcb;
+  font-weight: 500;
+}
+
+.compare td {
+  color: var(--muted);
+}
+
+.compare td:not(:first-child) {
+  text-align: center;
+}
+
+.compare tbody tr:last-child th,
+.compare tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.compare .col-featured {
+  background: rgba(143, 227, 174, 0.05);
+}
+
+.compare .check {
+  display: inline-grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: rgba(111, 213, 152, 0.12);
+  color: #8fe3ae;
+}
+
+.compare .check .icon {
+  width: 12px;
+  height: 12px;
+}
+
+.compare .dash {
+  color: #5f7a6b;
+}
+
+.compare .price-cell strong {
+  color: #ecfdf2;
+  font-weight: 600;
+}
+
+.compare .economy {
+  color: #b9f4d6;
+  font-weight: 600;
+}
+
+.compare-caption {
+  margin: 12px 0 0;
+  color: var(--muted-2);
+  font-size: 11px;
+  text-align: right;
+}
+
+/* ---------- Garantia / cancelamento ---------- */
+
+.guarantee {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 24px 26px;
+  border: 1px solid rgba(168, 236, 192, 0.2);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(70% 100% at 0% 0%, rgba(111, 213, 152, 0.09), transparent 60%),
+    rgba(255, 255, 255, 0.02);
+}
+
+.guarantee .icon-tile {
+  margin: 0;
+  flex: none;
+}
+
+.guarantee h3 {
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.guarantee p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ---------- FAQ ---------- */
+
+.faq-list {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  margin-bottom: 9px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.022);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(148, 200, 168, 0.24);
+  background: rgba(255, 255, 255, 0.032);
+}
+
+.faq-item[open] {
+  border-color: rgba(168, 236, 192, 0.26);
+  background: rgba(143, 227, 174, 0.04);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 21px;
+  color: #e1f5e6;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border-right: 1.7px solid var(--ice);
+  border-bottom: 1.7px solid var(--ice);
+  transform: rotate(45deg);
+  transition: transform 0.22s ease;
+  margin-top: -4px;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(225deg);
+  margin-top: 4px;
+}
+
+.faq-answer {
+  padding: 0 21px 20px;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+.faq-answer a {
+  color: var(--ice);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.faq-more {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.faq-more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ice);
+  font-weight: 600;
+}
+
+.faq-more .icon {
+  width: 14px;
+  height: 14px;
+}
+
+.faq-group {
+  max-width: 820px;
+  margin: 0 auto 38px;
+}
+
+.faq-group:last-child {
+  margin-bottom: 0;
+}
+
+.faq-group > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  font-size: 19px;
+}
+
+.faq-group > h2 .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--ice);
+}
+
+/* ---------- Responsivo ---------- */
+
+@media (max-width: 940px) {
+  .pricing-panel {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 34px;
+  }
+
+  .pricing-copy {
+    max-width: 620px;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+
+  .plan-card--featured {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 620px) {
+  .pricing-panel {
+    padding: 24px;
+    border-radius: var(--radius-lg);
+  }
+
+  .price-card {
+    padding: 22px;
+  }
+
+  .price-amount {
+    font-size: 46px;
+  }
+
+  .plan-card {
+    padding: 24px;
+  }
+
+  .guarantee {
+    padding: 20px;
+  }
+
+  .faq-item summary {
+    padding: 16px 17px;
+    font-size: 13.5px;
+  }
+
+  .faq-answer {
+    padding: 0 17px 17px;
+    font-size: 13px;
+  }
+
+  .compare th,
+  .compare td {
+    padding: 12px 14px;
+  }
+}
